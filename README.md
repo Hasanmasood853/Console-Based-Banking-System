@@ -36,13 +36,6 @@ A professional, console-based banking management system built in C++. This proje
 * `Customer.h` / `Customer.cpp`: Customer actions and transaction processing.
 * `Account.h` / `Account.cpp`: Core financial account structure.
 
-## 💻 How to Run
-
-**Using Visual Studio:**
-1. Open the project solution.
-2. Press `Ctrl + Shift + B` to build the project.
-3. Press `Ctrl + F5` to run the application.
-
 **Default Admin Credentials:**
 * **ID:** `1`
 * **Password:** `admin1234`
