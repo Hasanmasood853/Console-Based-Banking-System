@@ -1,0 +1,13 @@
+
+========================================
+            BANK STATISTICS             
+========================================
+Total active employees : 2
+Total active customers : 3
+Total cash in vault    : $551314.00
+Total Accounts created : 6
+
+	--- Top Client ---
+	Name    : Ali
+	Balance : $251314.00
+========================================
